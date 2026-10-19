@@ -5,7 +5,7 @@ This library integrates several open source tools for creating and inspecting OA
 
 Python libraries are installed to standard Python library path::
 
-        /usr/lib/python2.x/site-python/information-package-tools
+        /usr/lib/python3.x/site-python/information-package-tools
 
 Command line tools and utilites are installed to::
 
